@@ -1,0 +1,19 @@
+***Rota Hesaplama Özellikleri***
+
+-API'den alınan bilgiler ile 2 nokta arasındaki uzaklık hesabı, rota hesabı ve süre hesabı yapılabilmektedir.
+-Uygulamaya kalkış ve varış lokasyon bilgileri yazılır, uygulama API sayesinde iki nokta arasındaki uzaklığı KM cinsinden hesaplar, yolculuk süresini hesaplar ve kalkış noktasından varış noktasına kadar olan güzergahı adım adım yazar. 
+-Rota; İl, İlçe, Mahalle, Cadde bilgilerine göre özelleştirilebilir ve tam kalkış ile varış lokasyonları arasındaki rota kolayca ve doğru bir şekilde hesaplayabilmektedir.
+
+
+***Uygulamanın Yapımı***
+1- Projenin tamamı Python programlama dili ile yazılmıştır.
+2. GraphHopper API: Uzaklık, Rota hesabı ve süre hesabını hesaplayabilmemizi sağlayan API'dir.
+
+***Kullanılan Ek Python Kütüphaneleri***
+1- Streamlit: Butonlar, metin giriş kutuları, tablolar, metrikler gibi kullanıcı arayüzü ve web sayfasını oluşturmamızı kolaylaştırmıştır.
+2- Requests: Python'dan GraphHopper API'sine HTTP istekleri göndermek ve API'den gelen yanıtı almak için kullanılan kütüphanedir.
+3- Pandas: GraphHopper API'sinden gelen adım adım güzergah talimatlarını alıp, bunları st.dataframe ile güzel ve düzenli bir tablo halinde kullanıcıya göstermek için kullanılmıştır.
+
+
+
+
